@@ -1,0 +1,83 @@
+{
+  "project": "پروژه کافه و رستوران روف‌گاردن اندیشه",
+  "version": "1.0",
+  "nodes": [
+    {
+      "id": "DOC-تایید ادامهV-002",
+      "type": "document",
+      "title": "Project Charter"
+    },
+    {
+      "id": "DOC-STR-002",
+      "type": "document",
+      "title": "مدل کسب‌وکار"
+    },
+    {
+      "id": "DOC-MKT-003",
+      "type": "document",
+      "title": "تحلیل رقبا"
+    },
+    {
+      "id": "DOC-ARC-001",
+      "type": "document",
+      "title": "برنامه فضایی"
+    },
+    {
+      "id": "DOC-KIT-001",
+      "type": "document",
+      "title": "راهبرد آشپزخانه"
+    },
+    {
+      "id": "DOC-MEN-001",
+      "type": "document",
+      "title": "معماری منو"
+    },
+    {
+      "id": "DOC-FIN-001",
+      "type": "document",
+      "title": "مالی Model Structure"
+    },
+    {
+      "id": "DEC-028",
+      "type": "decision",
+      "title": "Lease-aware investment"
+    },
+    {
+      "id": "RSK-006",
+      "type": "risk",
+      "title": "روف‌گاردن capacity dependency"
+    }
+  ],
+  "edges": [
+    {
+      "from": "DOC-MKT-003",
+      "to": "DOC-STR-002",
+      "relation": "informs"
+    },
+    {
+      "from": "DOC-STR-002",
+      "to": "DOC-ARC-001",
+      "relation": "drives"
+    },
+    {
+      "from": "DOC-MEN-001",
+      "to": "DOC-KIT-001",
+      "relation": "drives"
+    },
+    {
+      "from": "DOC-ARC-001",
+      "to": "DOC-FIN-001",
+      "relation": "affects"
+    },
+    {
+      "from": "DEC-028",
+      "to": "DOC-FIN-001",
+      "relation": "constrains"
+    },
+    {
+      "from": "RSK-006",
+      "to": "DOC-ARC-001",
+      "relation": "mitigated_by"
+    }
+  ]
+}
