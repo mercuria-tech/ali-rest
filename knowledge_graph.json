@@ -1,0 +1,83 @@
+{
+  "project": "Project Rooftop Andisheh",
+  "version": "1.0",
+  "nodes": [
+    {
+      "id": "DOC-GOV-002",
+      "type": "document",
+      "title": "Project Charter"
+    },
+    {
+      "id": "DOC-STR-002",
+      "type": "document",
+      "title": "Business Model"
+    },
+    {
+      "id": "DOC-MKT-003",
+      "type": "document",
+      "title": "Competitor Analysis"
+    },
+    {
+      "id": "DOC-ARC-001",
+      "type": "document",
+      "title": "Space Program"
+    },
+    {
+      "id": "DOC-KIT-001",
+      "type": "document",
+      "title": "Kitchen Strategy"
+    },
+    {
+      "id": "DOC-MEN-001",
+      "type": "document",
+      "title": "Menu Architecture"
+    },
+    {
+      "id": "DOC-FIN-001",
+      "type": "document",
+      "title": "Financial Model Structure"
+    },
+    {
+      "id": "DEC-028",
+      "type": "decision",
+      "title": "Lease-aware investment"
+    },
+    {
+      "id": "RSK-006",
+      "type": "risk",
+      "title": "Rooftop capacity dependency"
+    }
+  ],
+  "edges": [
+    {
+      "from": "DOC-MKT-003",
+      "to": "DOC-STR-002",
+      "relation": "informs"
+    },
+    {
+      "from": "DOC-STR-002",
+      "to": "DOC-ARC-001",
+      "relation": "drives"
+    },
+    {
+      "from": "DOC-MEN-001",
+      "to": "DOC-KIT-001",
+      "relation": "drives"
+    },
+    {
+      "from": "DOC-ARC-001",
+      "to": "DOC-FIN-001",
+      "relation": "affects"
+    },
+    {
+      "from": "DEC-028",
+      "to": "DOC-FIN-001",
+      "relation": "constrains"
+    },
+    {
+      "from": "RSK-006",
+      "to": "DOC-ARC-001",
+      "relation": "mitigated_by"
+    }
+  ]
+}
